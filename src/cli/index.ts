@@ -123,8 +123,9 @@ export function buildProgram(): Command {
     .description("Render an ArgML document to a self-contained HTML page.")
     .argument("<file>", "path to .argml.xml file")
     .option("--output <html>", "output HTML file path")
-    .action((file: string, options: { output?: string }) => {
-      exit(runRender(file, options.output ? { output: options.output } : {}));
+    .option("--overlay <overlay>", "apply a reader-overlay to the rendered page")
+    .action((file: string, options: { output?: string; overlay?: string }) => {
+      exit(runRender(file, options));
     });
 
   return program;

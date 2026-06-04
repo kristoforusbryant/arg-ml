@@ -7,6 +7,10 @@ import { runRender } from "./render.js";
 
 const here = fileURLToPath(new URL(".", import.meta.url));
 const examplePath = resolve(here, "../../examples/morality-without-consciousness.argml.xml");
+const overlayPath = resolve(
+  here,
+  "../../examples/morality-without-consciousness.overlay.xml",
+);
 
 describe("runRender", () => {
   let tmp: string;
@@ -36,6 +40,19 @@ describe("runRender", () => {
 
   it("returns exit code 2 for a missing file", () => {
     const result = runRender(join(tmp, "missing.argml.xml"), {});
+    expect(result.exitCode).toBe(2);
+    expect(result.stderr).toContain("cannot read");
+  });
+
+  it("embeds overlay when --overlay is given", () => {
+    const result = runRender(examplePath, { overlay: overlayPath });
+    expect(result.exitCode).toBe(0);
+    expect(result.stdout).toContain('<script id="argml-overlay" type="application/argml-overlay-b64">');
+    expect(result.stdout).toContain('<script id="argml-initial-status" type="application/json">');
+  });
+
+  it("returns exit code 2 for a missing overlay file", () => {
+    const result = runRender(examplePath, { overlay: join(tmp, "missing.overlay.xml") });
     expect(result.exitCode).toBe(2);
     expect(result.stderr).toContain("cannot read");
   });

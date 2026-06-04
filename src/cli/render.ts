@@ -1,10 +1,11 @@
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { renderHTML } from "../render/html.js";
 import { type LoadedDocument, loadDocument } from "./load.js";
 import type { CommandResult } from "./validate.js";
 
 export interface RenderOptions {
   output?: string;
+  overlay?: string;
 }
 
 export function runRender(path: string, options: RenderOptions): CommandResult {
@@ -29,7 +30,20 @@ export function runRender(path: string, options: RenderOptions): CommandResult {
     };
   }
 
-  const html = renderHTML(loaded.parse.document, { source: loaded.source });
+  let overlaySource: string | undefined;
+  if (options.overlay !== undefined) {
+    try {
+      overlaySource = readFileSync(options.overlay, "utf8");
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err);
+      return { stdout: "", stderr: `argml: cannot read ${options.overlay}: ${msg}\n`, exitCode: 2 };
+    }
+  }
+
+  const html = renderHTML(loaded.parse.document, {
+    source: loaded.source,
+    ...(overlaySource !== undefined ? { overlaySource } : {}),
+  });
 
   if (options.output) {
     try {
