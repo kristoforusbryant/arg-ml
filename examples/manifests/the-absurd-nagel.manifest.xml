@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<argml-manifest xmlns="urn:argml-manifest:v1" spec-version="0.2">
+
+  <source>
+    <url>https://www.jstor.org/stable/2024942</url>
+    <title>The Absurd</title>
+    <author>Thomas Nagel</author>
+    <date>1971-10-21</date>
+  </source>
+
+  <head>
+    <metadata>
+      <title>The Absurd</title>
+      <author>Thomas Nagel</author>
+      <date>1971-10-21</date>
+      <source>https://www.jstor.org/stable/2024942</source>
+    </metadata>
+    <provenance>
+      <generator id="g-original" type="human" who="Thomas Nagel"
+                 date="1971-10-21" role="original-author"/>
+      <generator id="g-extract" type="llm" model="claude-sonnet-4-6"
+                 date="2026-05-18" role="extractor"/>
+    </provenance>
+    <imports>
+      <import prefix="sep" doc="https://plato.stanford.edu/entries/"/>
+      <import prefix="camus" doc="https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus"/>
+    </imports>
+    <terms>
+      <term id="absurd" scope="local"/>
+      <term id="absurdity" scope="local"/>
+      <term id="seriousness" scope="local"/>
+      <term id="backward-step" scope="local"/>
+      <term id="skepticism" canonical="sep:skepticism"/>
+      <term id="sub-specie-aeternitatis" scope="local"/>
+      <term id="self-transcendence" canonical="sep:personal-identity-and-ethics"/>
+    </terms>
+    <assumptions/>
+    <takeaways>
+      <takeaway ref="C2.4b" priority="primary"/>
+      <takeaway ref="C6.11" priority="secondary"/>
+      <takeaway ref="C2.3" priority="load-bearing"/>
+    </takeaways>
+  </head>
+
+  <edits>
+
+    <!-- ===== §0 PREAMBLE ===== -->
+
+    <!-- ¶0.4: Nagel's opening puzzle — standard reasons fail yet feel apt -->
+    <inline section="0" paragraph="4">
+      <find>the reasons usually
+offered in defense of this conviction are patently inadequate: they could not really explain why life is absurd</find>
+      <replace><claim id="C0.1" provenance="g-extract">the reasons usually
+offered in defense of this conviction are patently inadequate: they could not really explain why life is absurd</claim></replace>
+    </inline>
+
+    <!-- ===== §I  STANDARD ARGUMENTS EXAMINED AND REJECTED ===== -->
+
+    <!-- ¶1.1: "Nothing matters in a million years" — attacked as self-undermining -->
+    <inline section="1" paragraph="1">
+      <find>nothing we do
+now will matter in a million years.</find>
+      <replace><claim id="C1.1-obj" mode="anticipated-objection" provenance="g-extract">nothing we do
+now will matter in a million years.</claim></replace>
+    </inline>
+
+    <!-- ¶1.3: Standard temporal/spatial arguments fail -->
+    <inline section="1" paragraph="3">
+      <find>none of these evident facts can be what makes life absurd,
+if it is absurd.</find>
+      <replace><claim id="C1.3" supports="C0.1" attacks="C1.1-obj" attack-type="rebut" provenance="g-extract">none of these evident facts can be what makes life absurd,
+if it is absurd.</claim></replace>
+    </inline>
+
+    <!-- ¶1.8: The pivot — standard arguments fail but point at something real -->
+    <inline section="1" paragraph="8">
+      <find>The standard arguments for absurdity appear therefore to fail as
+arguments. Yet I believe they attempt to express something that
+is difficult to state, but fundamentally correct.</find>
+      <replace><claim id="C1.8" supports="C0.1" credence="considered" provenance="g-extract">The standard arguments for <term ref="absurdity">absurdity</term> appear therefore to fail as
+arguments. Yet I believe they attempt to express something that
+is difficult to state, but fundamentally correct.</claim></replace>
+    </inline>
+
+    <!-- ===== §II  NAGEL'S POSITIVE ACCOUNT ===== -->
+
+    <!-- ¶2.3: The philosophical condition — collision of seriousness with perpetual doubt (load-bearing) -->
+    <inline section="2" paragraph="3">
+      <find>This condition is supplied, I shall argue,
+by the collision between the seriousness with which we take our
+lives and the perpetual possibility of regarding everything about
+which we are serious as arbitrary, or open to doubt.</find>
+      <replace><claim id="C2.3" provenance="g-extract">This condition is supplied, I shall argue,
+by the collision between the <term ref="seriousness">seriousness</term> with which we take our
+lives and the perpetual possibility of regarding everything about
+which we are serious as arbitrary, or open to doubt.</claim></replace>
+    </inline>
+
+    <!-- ¶2.4: Two inescapable viewpoints — the setup for C2.4b -->
+    <inline section="2" paragraph="4">
+      <find>We cannot live human lives without energy and attention, nor
+without making choices which show that we take some things more
+seriously than others. Yet we have always available a point of view
+outside the particular form of our lives, from which the seriousness
+appears gratuitous.</find>
+      <replace><claim id="C2.4a" supports="C2.3" provenance="g-extract">We cannot live human lives without energy and attention, nor
+without making choices which show that we take some things more
+seriously than others. Yet we have always available a point of view
+outside the particular form of our lives, from which the <term ref="seriousness">seriousness</term>
+appears gratuitous.</claim></replace>
+    </inline>
+
+    <!-- ¶2.4: PRIMARY TAKEAWAY — what makes life absurd -->
+    <inline section="2" paragraph="4">
+      <find>These two inescapable viewpoints collide in us,
+and that is what makes life absurd. It is absurd because we ignore
+the doubts that we know cannot be settled, continuing to live with
+nearly undiminished seriousness in spite of them.</find>
+      <replace><claim id="C2.4b" supports="C2.3" provenance="g-extract">These two inescapable viewpoints collide in us,
+and that is what makes life <term ref="absurd">absurd</term>. It is <term ref="absurd">absurd</term> because we ignore
+the doubts that we know cannot be settled, continuing to live with
+nearly undiminished <term ref="seriousness">seriousness</term> in spite of them.</claim></replace>
+    </inline>
+
+    <!-- ¶2.6–2.8: Supporting prose — unavoidability of seriousness -->
+    <wrap section="2" from="6" to="8">
+      <argument id="ARG-2.6" mode="supporting" supports="C2.4a" provenance="g-extract">
+        <wrapped-content/>
+      </argument>
+    </wrap>
+
+    <!-- ¶2.10: The backward step — inescapability of doubt -->
+    <inline section="2" paragraph="10">
+      <find>We step back to find that the whole system of justification
+and criticism, which controls our choices and supports our claims to
+rationality, rests on responses and habits that we never question,
+that we should not know how to defend without circularity, and to
+which we shall continue to adhere even after they are called into
+question.</find>
+      <replace><claim id="C2.10" supports="C2.4b" provenance="g-extract">We step back to find that the whole system of justification
+and criticism, which controls our choices and supports our claims to
+rationality, rests on responses and habits that we never question,
+that we should not know how to defend without circularity, and to
+which we shall continue to adhere even after they are called into
+question.</claim></replace>
+    </inline>
+
+    <!-- ¶2.11: The locus of absurdity is internal — we take the view without disengaging -->
+    <inline section="2" paragraph="11">
+      <find>Yet when we take this view and recognize
+what we do as arbitrary, it does not disengage us from life, and there
+lies our absurdity: not in the fact that such an external view can be
+taken of us, but in the fact that we ourselves can take it, without
+ceasing to be the persons whose ultimate concerns are so coolly
+regarded.</find>
+      <replace><claim id="C2.11" supports="C2.4b" provenance="g-extract">Yet when we take this view and recognize
+what we do as arbitrary, it does not disengage us from life, and there
+lies our <term ref="absurdity">absurdity</term>: not in the fact that such an external view can be
+taken of us, but in the fact that we ourselves can take it, without
+ceasing to be the persons whose ultimate concerns are so coolly
+regarded.</claim></replace>
+    </inline>
+
+    <!-- ===== §III  LARGER PURPOSES; CAMUS'S DIAGNOSIS REBUTTED ===== -->
+
+    <!-- ¶3.1: Escape attempt — broader purposes confer meaning (anticipated objection) -->
+    <inline section="3" paragraph="1">
+      <find>One may try to escape the position by seeking broader ultimate
+concerns, from which it is impossible to step back</find>
+      <replace><claim id="C3.1-escape" mode="anticipated-objection" provenance="g-extract">One may try to escape the position by seeking broader ultimate
+concerns, from which it is impossible to step back</claim></replace>
+    </inline>
+
+    <!-- ¶3.4: Larger purposes subject to the same doubt -->
+    <inline section="3" paragraph="4">
+      <find>any such larger purpose can be put in doubt in the same
+way that the aims of an individual life can be, and for the same
+reasons.</find>
+      <replace><claim id="C3.4" attacks="C3.1-escape" attack-type="rebut" provenance="g-extract">any such larger purpose can be put in doubt in the same
+way that the aims of an individual life can be, and for the same
+reasons.</claim></replace>
+    </inline>
+
+    <!-- ¶3.5: Fundamental doubt cannot be laid to rest once begun -->
+    <inline section="3" paragraph="5">
+      <find>What makes doubt inescapable with regard to the limited aims
+of individual life also makes it inescapable with regard to any larger
+purpose that encourages the sense that life is meaningful. Once the
+fundamental doubt has begun, it cannot be laid to rest.</find>
+      <replace><claim id="C3.5" supports="C3.4" attacks="C3.1-escape" attack-type="rebut" provenance="g-extract">What makes doubt inescapable with regard to the limited aims
+of individual life also makes it inescapable with regard to any larger
+purpose that encourages the sense that life is meaningful. Once the
+fundamental doubt has begun, it cannot be laid to rest.</claim></replace>
+    </inline>
+
+    <!-- ¶3.6: Camus's diagnosis — world-collision (attributed) -->
+    <inline section="3" paragraph="6">
+      <find>Camus maintains in The Myth of Sisyphus that the absurd arises
+because the world fails to meet our demands for meaning.</find>
+      <replace><claim id="L-camus-diag" mode="attributed" attributed-to="Camus"
+           source="https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus"
+           same-as="camus:absurd-world-failure"
+           provenance="g-extract">Camus maintains in The Myth of Sisyphus that the <term ref="absurd">absurd</term> arises
+because the world fails to meet our demands for meaning.</claim></replace>
+    </inline>
+
+    <!-- ¶3.6: Nagel's rebuttal — collision within ourselves, not with world -->
+    <inline section="3" paragraph="6">
+      <find>the absurdity of
+our situation derives not from a collision between our expectations
+and the world, but from a collision within ourselves.</find>
+      <replace><claim id="C3.6" attacks="L-camus-diag" attack-type="rebut" supports="C2.4b" provenance="g-extract">the <term ref="absurdity">absurdity</term> of
+our situation derives not from a collision between our expectations
+and the world, but from a collision within ourselves.</claim></replace>
+    </inline>
+
+    <!-- ===== §IV  THE NO-STANDPOINT OBJECTION ===== -->
+
+    <!-- ¶4.1: Objection — backward step lands on thin air -->
+    <inline section="4" paragraph="1">
+      <find>It may be objected that the standpoint from which these doubts
+are supposed to be felt does not exist-that if we take the recommended backward step we will land on thin air, without any basis
+for judgment about the natural responses we are supposed to be
+surveying.</find>
+      <replace><claim id="C4.1-obj" mode="anticipated-objection" provenance="g-extract">It may be objected that the standpoint from which these doubts
+are supposed to be felt does not exist-that if we take the recommended <term ref="backward-step">backward step</term> we will land on thin air, without any basis
+for judgment about the natural responses we are supposed to be
+surveying.</claim></replace>
+    </inline>
+
+    <!-- ¶4.2: Nagel's reply — backward step doesn't abandon ordinary standards -->
+    <inline section="4" paragraph="2">
+      <find>But this objection misconceives the nature of the backward step.
+It is not supposed to give us an understanding of what is really
+important, so that we see by contrast that our lives are insignificant.
+We never, in the course of these reflections, abandon the ordinary
+standards that guide our lives.</find>
+      <replace><claim id="C4.2" attacks="C4.1-obj" attack-type="undermine" provenance="g-extract">But this objection misconceives the nature of the <term ref="backward-step">backward step</term>.
+It is not supposed to give us an understanding of what is really
+important, so that we see by contrast that our lives are insignificant.
+We never, in the course of these reflections, abandon the ordinary
+standards that guide our lives.</claim></replace>
+    </inline>
+
+    <!-- ===== §V  ANALOGY WITH EPISTEMOLOGICAL SKEPTICISM ===== -->
+
+    <!-- ¶5.1: The absurd resembles epistemological skepticism -->
+    <inline section="5" paragraph="1">
+      <find>philosophical perception of the absurd
+resembles epistemological skepticism.</find>
+      <replace><claim id="C5.1" supports="C2.4b" provenance="g-extract">philosophical perception of the <term ref="absurd">absurd</term>
+resembles epistemological <term ref="skepticism">skepticism</term>.</claim></replace>
+    </inline>
+
+    <!-- ¶5.2–5.6: Skepticism analogy elaborated — supporting argument -->
+    <wrap section="5" from="2" to="6">
+      <argument id="ARG-5.2" mode="analogy" supports="C5.1" provenance="g-extract">
+        <wrapped-content/>
+      </argument>
+    </wrap>
+
+    <!-- ¶5.7: After philosophical skepticism we return with irony (analogy for §VI) -->
+    <wrap section="5" from="7" to="8">
+      <argument id="ARG-5.7" mode="analogy" supports="C6.11" provenance="g-extract">
+        <wrapped-content/>
+      </argument>
+    </wrap>
+
+    <!-- ¶5.9: What sustains us is not reason but something more basic -->
+    <inline section="5" paragraph="9">
+      <find>What sustains us, in belief as in action, is not reason or justification, but something more basic than these</find>
+      <replace><claim id="C5.9" supports="C2.4b" provenance="g-extract">What sustains us, in belief as in action, is not reason or justification, but something more basic than these</claim></replace>
+    </inline>
+
+    <!-- ===== §VI  ESCAPE ATTEMPTS FAIL; THE RIGHT RESPONSE IS IRONY ===== -->
+
+    <!-- ¶6.4: Mouse thought experiment — self-consciousness is the condition of absurdity -->
+    <wrap section="6" from="4" to="4">
+      <argument id="ARG-6.4" mode="thought-experiment" supports="C2.4a" provenance="g-extract">
+        <wrapped-content/>
+      </argument>
+    </wrap>
+
+    <!-- ¶6.5: Cannot escape self-consciousness by an act of will -->
+    <inline section="6" paragraph="5">
+      <find>we cannot refuse consciously, for to do that we would have to be aware of the viewpoint
+we were refusing to adopt. The only way to avoid the relevant selfconsciousness would be either never to attain it or to forget itneither of which can be achieved by the will.</find>
+      <replace><claim id="C6.5" supports="C2.4b" provenance="g-extract">we cannot refuse consciously, for to do that we would have to be aware of the viewpoint
+we were refusing to adopt. The only way to avoid the relevant selfconsciousness would be either never to attain it or to forget itneither of which can be achieved by the will.</claim></replace>
+    </inline>
+
+    <!-- ¶6.7: Absurdity's main condition — transcendent consciousness dragooned into immanent life -->
+    <inline section="6" paragraph="7">
+      <find>the dragooning of an unconvinced transcendent consciousness into the service of an immanent, limited enterprise like
+a human life.</find>
+      <replace><claim id="C6.7" supports="C2.4b" provenance="g-extract">the dragooning of an unconvinced transcendent consciousness into the service of an immanent, limited enterprise like
+a human life.</claim></replace>
+    </inline>
+
+    <!-- ¶6.9: Camus's recommended response — defiance and scorn (attributed) -->
+    <inline section="6" paragraph="9">
+      <find>What he recommends is
+defiance or scorn. We can salvage our dignity, he appears to believe,
+by shaking a fist at the world which is deaf to our pleas, and continuing to live in spite of it.</find>
+      <replace><claim id="L-camus-def" mode="attributed" attributed-to="Camus"
+           source="https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus"
+           same-as="camus:defiance-recommendation"
+           provenance="g-extract">What he recommends is
+defiance or scorn. We can salvage our dignity, he appears to believe,
+by shaking a fist at the world which is deaf to our pleas, and continuing to live in spite of it.</claim></replace>
+    </inline>
+
+    <!-- ¶6.10: Nagel rejects Camus's defiance as romantic and self-pitying -->
+    <inline section="6" paragraph="10">
+      <find>This seems to me romantic and slightly self-pitying. Our absurdity
+warrants neither that much distress nor that much defiance.</find>
+      <replace><claim id="C6.10" attacks="L-camus-def" attack-type="rebut" provenance="g-extract">This seems to me romantic and slightly self-pitying. Our <term ref="absurdity">absurdity</term>
+warrants neither that much distress nor that much defiance.</claim></replace>
+    </inline>
+
+    <!-- ¶6.10: Absurdity as a manifestation of our most advanced characteristics -->
+    <inline section="6" paragraph="10">
+      <find>absurdity is one of the most human things about us: a manifestation of our most advanced- and interesting characteristics.</find>
+      <replace><claim id="C6.10b" supports="C6.11" provenance="g-extract"><term ref="absurdity">absurdity</term> is one of the most human things about us: a manifestation of our most advanced- and interesting characteristics.</claim></replace>
+    </inline>
+
+    <!-- ¶6.11: A sense of the absurd is a way of perceiving our true situation -->
+    <inline section="6" paragraph="11">
+      <find>If a sense of the absurd is a way of perceiving our true situation
+(even though the situation is not absurd until the perception
+arises), then what reason can we have to resent or escape it?</find>
+      <replace><claim id="C6.11a" supports="C6.11" provenance="g-extract">If a sense of the <term ref="absurd">absurd</term> is a way of perceiving our true situation
+(even though the situation is not absurd until the perception
+arises), then what reason can we have to resent or escape it?</claim></replace>
+    </inline>
+
+    <!-- ¶6.11: SECONDARY TAKEAWAY — approach absurd life with irony, not heroism or despair -->
+    <inline section="6" paragraph="11">
+      <find>we can approach our absurd lives with irony instead of
+heroism or despair.</find>
+      <replace><claim id="C6.11" attacks="L-camus-def" attack-type="rebut" supports="C6.10b" provenance="g-extract">we can approach our <term ref="absurd">absurd</term> lives with irony instead of
+heroism or despair.</claim></replace>
+    </inline>
+
+    <!-- ===== INFERENCES ===== -->
+
+    <!-- Standard arguments fail, yet express something real → the real condition is the collision -->
+    <insert section="1" after="8">
+      <inference id="I1" from="C0.1 C1.8" to="C2.3"
+                 strength="moderate" provenance="g-extract"/>
+    </insert>
+
+    <!-- Unavoidability of seriousness + inescapability of backward step → absurdity -->
+    <insert section="2" after="11">
+      <inference id="I2" from="C2.4a C2.10 C2.11" to="C2.4b"
+                 pattern="conjunction-of-premises" strength="strong" provenance="g-extract"/>
+    </insert>
+
+    <!-- Absurdity derives from collision within → Camus's world-collision diagnosis is wrong -->
+    <insert section="3" after="6">
+      <inference id="I3" from="C2.4b C3.6" to="C3.6"
+                 strength="strong" provenance="g-extract"/>
+    </insert>
+
+    <!-- Absurdity is our most advanced characteristic + perception of true situation → irony -->
+    <insert section="6" after="11">
+      <inference id="I4" from="C6.10b C6.11a" to="C6.11"
+                 strength="moderate" provenance="g-extract"/>
+    </insert>
+
+    <!-- ===== §Notes: SUBSTANTIVE FOOTNOTES ===== -->
+
+    <!-- ¶7.4: Hume quotation — nature rescues us where reason fails -->
+    <inline section="7" paragraph="4">
+      <find>As Hume says in a famous passage of the Treatise</find>
+      <replace><note provenance="g-extract">As Hume says in a famous passage of the Treatise</note></replace>
+    </inline>
+
+    <!-- ¶7.5: Camus Sisyphus quote — evidence for L-camus-def -->
+    <inline section="7" paragraph="5">
+      <find>Sisyphus, proletarian of the gods, powerless and rebellious, knows the whole extent of his wretched condition: it is what he thinks of during his descent. The lucidity that was to constitute his torture at the same time crowns his victory. There is no fate that cannot be surmounted by scorn</find>
+      <replace><note provenance="g-extract">Sisyphus, proletarian of the gods, powerless and rebellious, knows the whole extent of his wretched condition: it is what he thinks of during his descent. The lucidity that was to constitute his torture at the same time crowns his victory. There is no fate that cannot be surmounted by scorn</note></replace>
+    </inline>
+
+  </edits>
+
+</argml-manifest>

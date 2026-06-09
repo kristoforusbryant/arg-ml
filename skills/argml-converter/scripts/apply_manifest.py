@@ -910,7 +910,7 @@ def assemble_body(rendered: list[RenderedSection]) -> str:
     for sec in rendered:
         section_parts: list[str] = []
         if sec.heading is not None:
-            section_parts.append(f"  <heading>{_escape_text(sec.heading)}</heading>")
+            section_parts.append(f"  <heading>## {_escape_text(sec.heading)}</heading>")
         for item in sec.items:
             if item.is_block:
                 section_parts.append(_indent(item.body, "  "))
