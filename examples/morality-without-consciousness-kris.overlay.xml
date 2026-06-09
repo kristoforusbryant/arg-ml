@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reader-overlay xmlns="urn:argml:v1"
+                reader="reader-example"
+                updated="2026-05-12">
+
+  <imports>
+    <import prefix="ian-mwc"
+            doc="https://www.lesswrong.com/posts/bWuhKA8bhsPGN7zRJ/morality-without-consciousness"/>
+    <import prefix="my-corpus"
+            doc="https://example.org/my-definitions"/>
+  </imports>
+
+  <attitudes>
+    <attitude target="ian-mwc:A1" kind="accept" credence="confident"/>
+
+    <attitude target="ian-mwc:C2.4" kind="accept" credence="confident">
+      If physicalism is true, I agree with it. I am still open to the idea of dualism.
+    </attitude>
+
+    <attitude target="ian-mwc:C3.1" kind="accept" credence="confident">
+      The reductio is clean and I accept it.
+    </attitude>
+
+    <attitude target="ian-mwc:I-3.1" kind="accept" credence="considered">
+      Insofar as physicalism is true, I can grant that the interpretation whereby 
+      consciousness is intrinsic to the neurophysical processes seems most likely.
+      I am holding judgement until I understand better the modern
+      dualism vs physicalism debate.
+    </attitude>
+
+    <attitude target="ian-mwc:C3.9" kind="accept" credence="considered"/>
+
+    <attitude target="ian-mwc:C4.5" kind="reject" rejection-type="rebut">
+      In the narrow sense of preference presented there, I don't think we can 
+      imply for it moral _obligation_, I would much prefer moral _consideration_. 
+      Which allows me to remove to assign close to zero "strength" to this duty.
+
+      This position is safer and retains many aspect of moral imperatives that
+      I currently hold.
+    </attitude>
+
+    <attitude target="ian-mwc:C4.6" kind="reject" rejection-type="rebut">
+      I find this defintion of preference problematic. 
+      There are many cases that fits this definition, but seems to imply
+      absurd conclusions. E.g. the cell or the man-less forklift.
+    </attitude>
+
+    <attitude target="ian-mwc:C4.9" kind="reject" rejection-type="rebut">
+      I don't think preference is sufficient to replace consciousness.
+      I belive that consciousness smuggles in assumptions about the neurophysiology
+      of consciousness with it. 
+      I think a moral framework should consider both preference and the neurophysiology
+      of the agent in question.
+      This makes it more difficult to attack the moral framework using naive examples
+      such as fans, forklift or plants.
+
+      This allows for argument about how consciousness substrate-specific.
+
+      That said, I still believe that separating consciousness with the neurophysiology
+      of consciousness is helpful in framing the debate if you accept physicalism.
+    </attitude>
+  </attitudes>
+
+  <substitutions>
+    <substitution target="ian-mwc:preference" use="my-corpus:preference-v2">
+      My definition slightly refines IanWS' definition in that we need to bound a 
+      local system that decreases entropy, while letting the rest of the system increase
+      in entropy.
+
+      I would refine this as the entity's expressed interest that reduces entropy of its'
+      environment.
+    </substitution>
+  </substitutions>
+</reader-overlay>
